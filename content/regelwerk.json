@@ -1,0 +1,508 @@
+{
+  "title": "Empire State Regelwerk",
+  "updated": "2026",
+  "sections": [
+    {
+      "title": "Hinweise",
+      "items": [
+        {
+          "title": "Allgemein",
+          "text": "Unser Regelwerk befindet sich in\nständiger\nBearbeitung. Jeder Spieler auf\nunserem\nServer ist verpflichtet, sich stets auf dem neuesten Stand zu halten."
+        }
+      ]
+    },
+    {
+      "title": "Allgemeine Regeln §1",
+      "items": [
+        {
+          "title": "Übersicht",
+          "text": "Unwissenheit schützt nicht vor Strafe!\nAlle hier aufgeführten Regeln sind zu jeder Zeit einzuhalten.\nDas Ausnutzen von Grauzonen wird mit einem Bann bestraft.."
+        },
+        {
+          "title": "§1 Abs.1",
+          "text": "Mit dem Verbinden auf „Empire State” akzeptierst du:\n1. unser Regelwerk und bestätigst damit, dass du unser Regelwerk gelesen und verstanden hast.\n2. die Veröffentlichung einer Tonaufnahme deiner Stimme z.B. auf Clips, Twitch oder YouTube usw.\n3. das Speichern folgender Daten: Verbindungszeit, Discord ID/Name, Steam ID/Name, Rockstar Lizenz, FiveM Lizenz und IP-Adresse. Alle Daten werden gespeichert (Datenschutz) und sind für das Team einsehbar.\n4. dem Netzwerk \"Empire State\" in keinster Weise zu schaden und streng vertraulich mit internen Informationen umzugehen."
+        },
+        {
+          "title": "§1.Abs. 2",
+          "text": "Voraussetzung, um auf Empire State spielen zu können, ist ein funktionierendes Mikrofon, mit dem dich die anderen User klar und deutlich verstehen. Stimmverzerrer sind nur dann erlaubt, wenn sie zum RP passen und man klar verstanden werden kann."
+        },
+        {
+          "title": "§1.Abs. 3",
+          "text": "Das Serverteam behält sich das Recht vor:\n1.\njederzeit Regeln abzuändern oder zu löschen.\n2. Mitspieler jederzeit vom Projekt ausschließen.\n3. jede Situation individuell zu bewerten.\nDie Serverregeln dienen als Leitfaden für das Team,\nFür User sind diese aber bindend."
+        },
+        {
+          "title": "§1.Abs. 4 Support:",
+          "text": "Um Regelbrüche von Spielern zu melden, habt ihr die Möglichkeit über den Support Warteraum alles zu klären. Zudem gibt es das Ticket-System, wo jederzeit Regelbrüche gemeldet werden können mit Beweisen (Screenshots/Videos - Bild und Ton verpflichtend) . Sollten während einer Roleplay-Situation Regelbrüche stattfinden, muss die Roleplay-Situation trotzdem zu Ende gespielt werden.\nEine Beschwerde muss unter folgenden zeitlichen Kriterien eingereicht werden:\nSpätestens 24 Stunden nach dem Vergehen.\n1. Ausgenommen hiervon sind massive Regelverstöße, diese sind unverzüglich zu melden.\n2. Videomaterial darf unter folgenden Umständen verwendet werden:\n3. Videomaterial, in dem man persönlich OOC - Beleidigt wird oder Hetze über einen betrieben wird.\n4. Bei massiven Regelverstößen (Massen RDM oder VDM, DUPING, Buguse und Hacking, massive Regelverstöße, etc.) dürfen jegliche Beweise / Videomaterial für die Beschwerde verwendet werden.\n5. Beschuldigte haben in Beschwerdefällen bei Punkte, die unter §3 (Hacking & Bugusing) fallen, die Möglichkeit, ein Gegenbeweis-Video einzureichen. Sollte kein Gegenbeweis Video existieren, mangelhaft sein oder die Anschuldigung nicht ausreichend widerlegen, kann das Supportteam durch die Entwicklung eine Überprüfung des/der Spielers/Spielerin in Form einer Kontrolle des Computers beantragen. Sollte dieser Aufforderung nicht nachgekommen werden, steht es dem Teammitglied frei, den/die Spieler/in aus dem Projekt auszuschließen.\n6.Der Support über IC-Kommunikationsmittel (Handy, Funk, etc.) ist strengstens untersagt."
+        },
+        {
+          "title": "§1.Abs.5",
+          "text": "Rückerstattungen erfolgen nur mit einem deutlichen Videobeweis mit Uhrzeit, Datum und Ton."
+        },
+        {
+          "title": "§1.Abs.6",
+          "text": "Für die Beweissammlung seid ihr selbst verantwortlich und habt 24 Stunden Zeit, dies im Support einzureichen."
+        },
+        {
+          "title": "§1.Abs.7",
+          "text": "Jeder trägt die Verantwortung für seinen Account selbst, sollte ein Dritter euren Account nutzen, seid ihr dafür verantwortlich und werdet zur Rechenschaft gezogen."
+        },
+        {
+          "title": "§1.Abs.8",
+          "text": "Der Name des Charakters muss aus einem seriösen Vor- und Nachnamen bestehen.\nDer Name muss ernsthaft und realistisch sein. Adelstitel, akademische Titel o. ä. sind verboten. Der Ausweis wird bei der Einreise kontrolliert!\nWir behalten uns vor, unangebrachte Charakternamen ändern zu lassen."
+        },
+        {
+          "title": "§1.Abs.9",
+          "text": "Die Benutzung von Drittprogrammen, Mods und Executern ist strikt verboten."
+        },
+        {
+          "title": "§1.Abs.10",
+          "text": "Nur optische Modpacks sind erlaubt. Modpacks die einen Vorteil verschaffen wie No Day, No Night, Nativ, Brasilien o. ähnliche optische Modpacks sind verboten. Dazu zählen auch alle Waffensounds und Waffenskins jeglicher Art (realistisch oder unrealistisch). Wenn man sich nicht sicher ist kommt man vorher in den Support und fragt nach"
+        },
+        {
+          "title": "§1.Abs.11",
+          "text": "Fremdwerbung in egal welcher Art ist IC und auch OOC (Discord) strikt untersagt."
+        },
+        {
+          "title": "§1.Abs.12",
+          "text": "Sexuelle Belästigung,Ernidrigung, Demütigung und Rassismus sind strengstens verboten. Es darf nicht über die Sexualität und die Stimme des Gegenübers geurteilt werden."
+        },
+        {
+          "title": "§1.Abs.13",
+          "text": "Das Ausnutzen von Grauzonen und Bugs ist strikt verboten. Sollte euch eine Grauzone oder Bug auffallen, seid ihr verpflichtet, dies im Support zu melden und dies nicht auszunutzen."
+        },
+        {
+          "title": "§1.Abs.14",
+          "text": "RDM (Random Deathmatch) ist strikt verboten und bedeutet das absichtliche und grundlose Umbringen von anderen Spielern."
+        },
+        {
+          "title": "§1.Abs.15",
+          "text": "VDM (Vehicle Deathmatch) ist strikt verboten und bedeutet das absichtliche und\ngezielte Rammen von Spielern, um diese zu töten."
+        },
+        {
+          "title": "§1.Abs.16",
+          "text": "PowerRP und FailRP ist strikt verboten und bedeutet entweder, dass man jemandem keine Möglichkeit gibt, aus der Situation lebend zu entkommen oder man Handlungen durchführt, die in der Realität nicht möglich sind. Beispiel: Leute gefesselt auf einem Schiff stehen lassen oder mit 200 gegen einen Baum fahren, sich überschlagen und weiterfahren, nach einem Unfall aussteigen und wegrennen."
+        },
+        {
+          "title": "§1.Abs.17",
+          "text": "Das eigene Leben im Spiel ist das oberste Gut und dies ist egal in welcher Situation zu beschützen."
+        },
+        {
+          "title": "§1.Abs.18",
+          "text": "Meta-Gaming ist strikt verboten und bedeutet das Nutzen von Informationen, die außerhalb des Roleplays erfahren wurden. Ausnahmen sind Informationen, die vom Serverteam angekündigt werden."
+        },
+        {
+          "title": "§1.Abs.19",
+          "text": "Man kann jederzeit auf Empire State streamen. Ihr müsst dies nur im Titel durch z.B. [EMPIRE STATE] erkenntlich machen. Ausgenommen davon sind jegliche Support Gespräche, IC- sowie OOC."
+        },
+        {
+          "title": "§1.Abs.20",
+          "text": "Jegliche Information, die man in einem Stream erhält, darf man im RolePlay nicht\nverwenden und fällt unter Meta-Gaming."
+        },
+        {
+          "title": "§1.Abs.21",
+          "text": "OOC Talk ist\nstrengstens\nverboten."
+        },
+        {
+          "title": "§1.Abs.22",
+          "text": "Forderungen eines Team-Mitgliedes müsst ihr stets folgen!"
+        },
+        {
+          "title": "§1.Abs.23",
+          "text": "Combat Logging / RP Flucht ist strikt verboten."
+        },
+        {
+          "title": "§1.Abs.24 Waffen dürfen nicht weggeworfen werden, wenn man in einer aktiven RP-Situation ist.",
+          "text": "Beispiele: Nach einem Schussgefecht, wenn man hochgeholt wird."
+        },
+        {
+          "title": "§1.Abs.25",
+          "text": "Das Durchbrechen (durch Pitten) durch eine gesetzten oder gezogenen Auto-Mauer ist grundsätzlich verboten! (Eine Mauer gilt erst ab 3 Fahrzeugen)."
+        },
+        {
+          "title": "§1.Abs.26",
+          "text": "Söldnern, also bewusst Leute für bestimmte Fights oder Aktionen aufzunehmen, ist zu unterlassen."
+        },
+        {
+          "title": "§1.Abs.27",
+          "text": "Jeder Spieler, der eine Situation gegen einen anderen Spieler startet, hat eine Aufnahmepflicht, falls wir gegen Clips sehen wollen."
+        },
+        {
+          "title": "§1.Abs.10",
+          "text": "Neue Bürger\nNeue Bürger dürfen nicht direkt am Flughafen abgefangen werden.\nEiner Fraktion ist es untersagt, neue Bürger am Flughafen direkt anzuwerben.\n3. Verhalte dich mit deinem Charakter stets realistisch bzw. RP konform und deiner Rolle entsprechend."
+        },
+        {
+          "title": "§1.Abs.11",
+          "text": "Das Registrieren mit mehreren Accounts (Multi-Account) ist auf unserem Server verboten.\nDie Weitergabe des eigenen Accounts ist verboten und wird mit einem Community-Ausschluss bestraft. (Darunter zählt auch andere Personen am eigenen PC spielen zu lassen)"
+        },
+        {
+          "title": "§1.Abs.12",
+          "text": "RP-Inhalte von anderen Projekten sind hier nicht erwünscht."
+        },
+        {
+          "title": "§1.Abs.13",
+          "text": "Das private Anschreiben von Teamlern ist zu unterlassen, dies führt zu einer Sanktion, solange der Teamler keine Erlaubnis dafür erteilt hat. Dies ist jedem Teamler selbst überlassen."
+        },
+        {
+          "title": "§1 Abs. 14",
+          "text": "Supportfälle im Discord können durch das Team nur bewertet werden, mit Videobeweis. Ohne Videobeweis obliegt es allein dem jeweiligen Supporter, ob er sich eurem Problem annimmt."
+        },
+        {
+          "title": "§1 Abs. 15",
+          "text": "Es ist verboten, 30 Minuten vor und 30 Minuten nach einer Sonnenwende eine Größere Aktion zu starten."
+        },
+        {
+          "title": "§1 Abs. 16",
+          "text": "Es ist für Zivilisten, Gangs, Kartelle, Mafien, das PD etc. untersagt Kampfhelme / Motorradhelme zu tragen.\nHinweis: Motorradfahrer dürfen einen Motorradhelm tragen, müssen diesen jedoch beim Schusswechsel abnehmen !\nWird der “Helmträger” beschossen, darf er erst nach Abnehmen des Helmes zurückschießen. Es obliegt euch, ob ihr einen Helm nutzen wollt oder eben nicht. ."
+        },
+        {
+          "title": "§1 Abs. 17",
+          "text": "Wird ein Ladenraub gestartet, so darf man frühestens 15 Minuten nach Beginn des Raubes die Flucht antreten. Raubüberfälle dürfen von einer Person/Gruppe nur jede halbe Stunde gestartet werden!"
+        },
+        {
+          "title": "§1 Abs. 18",
+          "text": "Solltet ihr bei Banküberfällen keine Geiseln vorzeigen können, darf das SWAT Team hinzugezogen werden. Ihr habt fünf Minuten Zeit die Geisel/Geiseln vorzuweisen."
+        },
+        {
+          "title": "§1 Abs. 19",
+          "text": "MDler sowie Mechaniker genießen Unantastbarkeit!\nDie Unantastbarkeit verfällt, sofern ein triftiger Roleplay Hintergrund besteht. (Z.B.: Das Hochholen von Mitgliedern während einer Schießerei oder Sie andere provozieren.)"
+        },
+        {
+          "title": "§1 Abs. 20",
+          "text": "Es gilt Medic-RP zu führen, darunter versteht man Schmerzen realistisch auszuspielen."
+        }
+      ]
+    },
+    {
+      "title": "Roleplay Regeln Allgemein §2",
+      "items": [
+        {
+          "title": "§2 Abs. 1",
+          "text": "(1) Dein Leben ist dein höchstes Gut, der Tod ist deine größte Angst; verhalte dich dementsprechend.\n(2) Das Leben deines Charakters ist stets materiellen Gütern überzuordnen.\nWenn man keine Möglichkeit sieht, lebendig aus einer Situation herauszukommen, dann hat man aufzugeben und sein Leben zu schützen.\n(3) Im Gegenzug bedeutet dies auch, folgt jemand euren Anweisungen, darf ihm keine tödliche Gewalt angetan werden."
+        },
+        {
+          "title": "§2 Abs. 2",
+          "text": "“Vehicle Deathmatch” oder auch VDM genannt ist strengstens verboten.\nHierunter versteht man das sinnlose An- bzw. Überfahren von anderen Bürgern ohne jeglichen RP Hintergrund, hierzu zählt auch das grundlose pitten anderer Fahrzeuge. Das überfahren von Bürgern ist nur gestattet, wenn der direkte Fluchtweg absichtlich versperrt wird.\nBeispiel für einen triftigen RP Hintergrund:\nSollte ein Bürgern mit einer Waffe auf dich Zielen, darfst um dein Leben zu schützen diesen anfahren sollte er vor deinem Auto stehen."
+        },
+        {
+          "title": "§2 Abs. 3",
+          "text": "“Random Deathmatch” oder auch RDM genannt ist strengstens verboten!\nUm einen Spieler zu erschießen, muss immer ein triftiger RP-Hintergrund vorhanden sein.\nFür jede Schießerei muss ein Clip vorgewiesen werden können, um mögliche Supportfälle leichter zu klären."
+        },
+        {
+          "title": "§2 Abs. 4",
+          "text": "Power-RP ist nicht erlaubt.\nPower-RP bedeutet der gegnerischen Partei keinen Ausweg zu lassen außer den Tod des RP Charakters."
+        },
+        {
+          "title": "§2 Abs. 5",
+          "text": "FailRP ist nicht erlaubt\nFailRP bedeutet unrealistisches Verhalten bzw. Handlungen im Roleplay z.B wenn man gefesselt ist, kann man nicht mehr Funken oder Essen, desweiteren, überschlägt man sich mit einem Auto, so kann man nicht weiter fahren."
+        },
+        {
+          "title": "§2 Abs. 6",
+          "text": "Metagaming ist das Verwenden von OOC-Informationen im Roleplay, dies ist strengstens verboten. Zudem ist das Telefonieren, wie z.B. im Discord, während dem Roleplay untersagt.\nEs ist strengstens untersagt, sich während des Spielens in Streams oder Stream Chats aufzuhalten, wenn du mit dieser Partei einen RP-Strang hast. Dies wird als Meta-Gaming betrachtet (ausgenommen Moderatoren des Streamers)."
+        },
+        {
+          "title": "§2 Abs. 7",
+          "text": "RP Flucht ist nicht erlaubt.\nUnter RP Flucht versteht man auch unter Combat Logging, wenn man sich während einer laufenden RP Situation ausloggt."
+        },
+        {
+          "title": "§2 Abs. 8",
+          "text": "Korruption ist strengstens verboten und wird sanktioniert."
+        },
+        {
+          "title": "§2 Abs. 9",
+          "text": "Es gibt folgende Safezones:\n(1) Flughafen\n(2) Los Santos Medical Department\n(3) Legale Farming Routen\n(4) Würfelpark\n(5) Fahrschule\n(6) Kleidungsläden\nDas Bedrohen, Umbringen oder Ausrauben von Spielern ist an den im § 3.3 genannten Orten verboten. Sollten die sich in der Safezone befindenden Personen im Voraus provokant, beleidigend etc. gegenüber der Gegenpartei aufgefallen sein, so entfällt die Unantastbarkeit der Safezone! Sollte man provokant, beleidigend oder ähnliches Verhalten in einer Safezone gegenüber jemandem aufweisen, so muss man mit einer Bedrohung durch die Gegenpartei rechnen. Wenn auf Grund dessen eine Waffe auf einen gerichtet wird, hat man den Aufforderungen der Aggressoren Folge zu leisten. Andernfalls schützt man sein Leben nicht und wird dementsprechend sanktioniert. Safezonen dürfen nicht ausgenutzt werden, um einer RP-Situation zu entkommen."
+        },
+        {
+          "title": "§2 Abs. 10",
+          "text": "Staatsfahrzeuge dürfen nur mit triftigem RP Hintergrund gestohlen werden ( Fluchtsituation um sein Leben zu schützen, dazu zählt nicht: \"Ich brauche ein Auto\")"
+        },
+        {
+          "title": "§2 Abs. 11",
+          "text": "Drive-by ist von Fahrzeug zu Fahrzeug erlaubt.\nDrive-By ist von Helikopter zu Fahrzeug erlaubt.\nAusnahme davon ist, wenn die Person zuerst Feuer auf das Fahrzeug / den Heli eröffnet\nDrive-By ist in einem fahrenden Auto nur als Beifahrer, und in einem stehenden Auto auch als Fahrer erlaubt."
+        },
+        {
+          "title": "§2 Abs.12",
+          "text": "Wenn ein Spieler ausgeraubt wird, oder es zu einer anderen Raub situation kommt darf man von Spielern maximal 5.000$ Grüngeld aus der Tasche nehmen.\nAlles was drüber ist, wird sanktioniert und führt zu einem bei wiederholtem Verstoß zu einem Ban!"
+        },
+        {
+          "title": "§2 Abs. 13",
+          "text": "Sobald man bewusstlos ist, darf am Boden nicht mehr geredet werden, jedoch und die Situation muss dementsprechend ausgespielt werden, wenn man hochgeholt worden ist."
+        },
+        {
+          "title": "§2 Abs. 14",
+          "text": "Cop, Medic, Mafia, Gang-Baiting ist verboten. Das zählt als sinnlose Provokation von Fraktionen."
+        },
+        {
+          "title": "§2 Abs. 15",
+          "text": "Das Erkennen von Personen welche Vollmaskiert ( als Vollmaskierung gilt: Bedecken von Augen, Mund und nase sowie Kopf.) sind, ist nicht gestattet, außerdem darf man voll maskierte(Bandana zählt nicht als Vollmaskierung) Spieler nicht an der Stimme erkennen. In diesem Fall gilt das Millionenstadt Prinzip."
+        },
+        {
+          "title": "§2 Abs.16",
+          "text": "Innerhalb der eigenen Fraktion darf man sich untereinander auch mit Vollmaskierung erkennen."
+        },
+        {
+          "title": "§2 Abs. 17",
+          "text": "Das Klauen von Gegenständen aus Kofferräumen ist untersagt."
+        },
+        {
+          "title": "§2 Abs. 18",
+          "text": "Falls in einer RP-Situation ein Regelbruch stattfindet, seid ihr nicht von der RP-Situation befreit sondern\nspielt die Situation weiter. ( Falls es nicht möglich ist, die RP-Situation auszuspielen, seid ihr befugt mit /report einen Admin zu rufen oder sich in den Supp Warteraum zu begeben)"
+        },
+        {
+          "title": "§2 Abs. 19",
+          "text": "Es ist nicht gestattet im Roleplay auf das Regelwerk hinzuweisen, Sätze wie z. B. “ich geh in die Suppe”, \"Hab ich auf Bodycam” etc. sind verboten."
+        },
+        {
+          "title": "§2 Abs. 20",
+          "text": "Es ist nicht gestattet, mehr Personen im Fahrzeug zu transportieren, als es Plätze hat. Dies bedeutet je nach Fahrzeug, wie viele Personen auch tatsächlich einsteigen könnten.\nz.B 4 Sitzer = 4 Personen"
+        },
+        {
+          "title": "§2 Abs. 21",
+          "text": "Jeder Beamte einer Staatsfraktion ist zu jeder Zeit verpflichtet, seine Dienstnummer herauszugeben sowie alle staatlichen Waffen und Arbeitsutensilien abgeben, wenn sie außer Dienst sind."
+        },
+        {
+          "title": "§2 Abs. 22",
+          "text": "Sexuelle Belästigung ist auf unserem Server strengstens verboten und führt sofort zu einem permanenten Ban. Falls so eine Situation auftritt, darf man die Situation nicht ausspielen, sondern muss sich sofort im Support melden."
+        },
+        {
+          "title": "§2 Abs .23",
+          "text": "Es ist verboten, sich als eine offizielle Fraktion auszugeben, in der man kein Mitglied ist (Staats-, Neutrale und Bad Fraktionen!)."
+        },
+        {
+          "title": "§2 Abs. 24",
+          "text": "Teammitglieder im Aduty sind im RP zu ignorieren, zudem ist es nicht erlaubt, diese zu erkennen und/oder anzusprechen, es sei denn man wird von Ihm angesprochen oder zur Seite geholt."
+        },
+        {
+          "title": "§2 Abs. 25",
+          "text": "Das zusammen Agieren von Zivilisten ist maximal in einer Gruppe von 3 Personen erlaubt.Um zusammen agieren zu dürfen, müssen alle exakt dieselbe Kleidung tragen."
+        },
+        {
+          "title": "§2 Abs. 26",
+          "text": "Offizielle Bad Fraktionen dürfen aus 15 Mitgliedern bestehen."
+        },
+        {
+          "title": "§2 Abs. 27",
+          "text": "Mitglieder einer Staatsfraktion sind dazu verpflichtet, im Dienst mit einem Dienstauto zu fahren."
+        },
+        {
+          "title": "§2 Abs. 28",
+          "text": "Die maximale\nHaftzeit\nbeträgt 90 Hafteinheiten (80 Minuten),\nPDler\ndürfen ohne Richter maximal 60 Hafteinheiten vergeben.\nSollten die Rechte bis zur Inhaftierung ( sprich SG oder PD Zelle ) nicht vorgelesen werden, ist es das Recht eines jeden Bürgers, seine Haftzeit um die Hälfte verkürzen zu lassen.\nAußerdem:\n(1) Haftzeit im Staatsgefängnis darf durch schlechtes Verhalten bis zu 20 Hafteinheiten erhöht werden, wenn dies ein Richter stattgegeben hat. (Auch bei 90 HE)\n(2) Bei guter Führung oder kooperativem Verhalten bei der Festnahme darf die Haftzeit maximal 20 Einheiten verkürzt werden.\n(3) Im Gefängnis ist es strengstens Untersagt sich gegenseitig zu Töten oder auch Suizid zu begehen!\n(4) Jeder TV hat das Recht einen Anwalt zu kontaktieren, dies hat das PD sowie FIB zu berücksichtigen und ist dazu verpflichtet, dem TV sogar darauf hinzuweisen und zu ermöglichen, bevor er Inhaftiert wird."
+        },
+        {
+          "title": "§2 Abs. 29",
+          "text": "Die Polizeiausrüstung darf nach der Kündigung nicht mehr benutzt werden. Sobald man gekündigt wird, ist man verpflichtet, die Ausrüstung abzugeben."
+        },
+        {
+          "title": "§2 Abs. 30",
+          "text": "1.Nach einem starken Crash darfst du nicht weiterfahren und bist verpflichtet dein Auto zu reparieren oder ggf. es so auszuspielen, dass ein Medic und ein Mechaniker gerufen werden muss\n2. Ab 2 platten Reifen darf/kann man nicht weiterfahren, ebenso wenn der Motor Qualmt nach einem Crash."
+        },
+        {
+          "title": "§2 Abs. 31",
+          "text": "1. Das gemeinsame Agieren von Fraktionen ist nicht erlaubt, außer es besteht ein offizieller Bündnisvertrag, welcher von den Fraktionen Managern bestätigt werden muss!\n→ Ausnahme bilden dabei staatliche Fraktionen (FIB & PD)\n2. Fraktionen dürfen nicht mit Zivilisten agieren."
+        },
+        {
+          "title": "§2 Abs. 32",
+          "text": "Fahrzeuge, die einer Staatsfraktion angehören (LSPD, LSSD, FIB und LSMD) dürfen optisch nicht verändert werden, sprich dürfen nicht in Farbe lackiert werden z.B Pink, Blau oder Orange. Ausnahme bilden Undercover-Fahrzeuge!"
+        },
+        {
+          "title": "§2 Abs. 33",
+          "text": "Während einer Verfolgungsjagd/Kontrolle darf das Fahrzeug nicht ein- bzw. ausgeparkt werden. Fahrzeuge dürfen nach einer kriminellen Aktion erst 20 Minuten später eingeparkt werden."
+        },
+        {
+          "title": "§2 Abs. 34",
+          "text": "Während einer Verfolgungsjagd/Kontrolle darf man nicht in eine Safezone flüchten."
+        },
+        {
+          "title": "§2 Abs. 35",
+          "text": "Das Auftreten einer Fraktion muss ihrem Ruf entsprechen. Eine Gang lebt z.B. nicht in einer Villa und fährt keine Luxusfahrzeuge. Auch das Dominieren von z.B. dem Waffengeschäft ist einer Mafia gewidmet."
+        },
+        {
+          "title": "§2 Abs. 36",
+          "text": "Sollte eine Roleplay Situation durch einen Server Restart unterbrochen werden, sind alle Beteiligten dazu verpflichtet, im Anschluss wieder an der Situation teilzunehmen. Sollte dies nicht möglich sein, sollte man im Support Bescheid geben, bevor es zu einem Ausschluss kommen kann."
+        },
+        {
+          "title": "§2 Abs. 38",
+          "text": "Fraktion-Sperren Regelungen\nVon Legal zu Illegal ->\n5 Tage Sperre\nVon Illegal zu Legal ->\n2 Tage Sperre\nVon Legal zu Legal ->\n2 Tage Sperre\nVon Illegal zu Illegal ->\n5 Tage Sperre\nBei zu often Fraktions wechsel gibt es eine Funktionssperre von min. 7 Tagen."
+        },
+        {
+          "title": "§2 Abs. 39",
+          "text": "Es ist Zivilisten nicht gestattet, eine Schießerei mit einer offiziellen Fraktion (Bad Fraktion und Staatsfraktion) zu starten."
+        },
+        {
+          "title": "§2. Abs. 40",
+          "text": "Der Missbrauch von Dispatches werden vom Server bestraft."
+        },
+        {
+          "title": "§2 Abs.41",
+          "text": "Es ist unter keine Umständen erlaubt, Personen gefesselt zu töten, außer die Geisel schützt ihr Leben nicht. Sofern eine Geisel während einer laufenden RP Situation entfesselt wird, ist es nicht gestattet aus dieser Situation zu flüchten, Gegenwehr zu leisten etc."
+        },
+        {
+          "title": "§2 Abs. 42",
+          "text": "Wenn Personen ausgeraubt wurden, ist es nicht erlaubt, diese im Nachgang zu erschießen, um die Situation \"vergessen\" zu machen. Es sei denn, es kommt von der Gegenpartei zu Provokationen."
+        },
+        {
+          "title": "§2 Abs. 43",
+          "text": "Schießen mit Schuss-Call\n(1) Der Einsatz von Schusswaffen gegen einen Mitspieler muss realistisch nachvollziehbar und durch einen vorab stattgefundenen Auslöser (z.B. eine Provokation oder Bedrohung) gerechtfertigt sein.\n(2) Verbaler Schuss-Call: Klar und deutliche Anweisung. (Zum Beispiel: Stehen bleiben oder es knallt)Hierbei muss eine realistische Handlungszeit von etwa 5 Sekunden gegeben werden.\n(3) Nonverbaler Schusscall: Durch das Zielen mit der Waffe auf eine Person und eine damit verbundene Forderung. Der Schuscall gilt 3 Sekunden nach dem Zielen auf die\nPerson. (Staatliche Fraktionen mit eingebunden)\n(4)Bei beiden Calls muss sichergestellt werden, dass Kontakt zwischen den Parteien besteht und die Gegenpartei den Call wahrgenommen hat.\n(5) Ein Schuss-Call ist 15 Minuten gültig und ist entweder für die Person oder Personen wirksam, die aktiv an der RP-Situation beteiligt ist/sind. Wenn die RP-Situation beendet ist, verfällt der Schusscall.\nBeispiel: Man kann nicht wegfahren und nach 5 Minuten wiederkommen und einfach schießen. Hier braucht man selbstverständlich einen neuen Call.\n(6) Ausnahme: Staatsfraktionen dürfen Tazer benutzen ohne einen Call, wenn Sie sich bedroht fühlen. Für die Gegenpartei gilt dies NICHT als Schusscall.\n(7) Das sinnlose bloßstellen anderer ist verboten genauso wie das extreme Bloßstellen, besonders ohne RP Hintergrund."
+        },
+        {
+          "title": "§2 Abs. 44",
+          "text": "Geschossen werden darf nur, wenn ein RP-Strang zwischen mindestens 2 Parteien besteht."
+        },
+        {
+          "title": "§2 Abs. 45",
+          "text": "Das Verwenden von Emotes während eines Kampfes ist untersagt."
+        },
+        {
+          "title": "§2 Abs. 46",
+          "text": "Solltet ihr AFK sein,stellt sicher das ihr geschützt AFK steht, seid ihr jedoch länger als 15 Minuten weg, bitten wir euch zu disconnecten!"
+        },
+        {
+          "title": "§2 Abs. 47",
+          "text": "OOC Talk ist innerhalb des FFA Bereichs erlaubt! Sobald man diesen Bereich verlässt, gelten die normalen Regelungen."
+        }
+      ]
+    },
+    {
+      "title": "NewLife Regelung §3",
+      "items": [
+        {
+          "title": "§3.Abs. 1",
+          "text": "Solltet ihr bewusstlos sein, so dürft ihr nicht mehr sprechen. Man darf jedoch Laute von sich geben (z.B. stöhnen, husten etc.)"
+        },
+        {
+          "title": "§3.Abs. 2",
+          "text": "Sollte euch ein Mediziner rechtzeitig behandeln, so dürft ihr euch an die letzten 10 Minuten nicht mehr erinnern."
+        },
+        {
+          "title": "§3.Abs. 3",
+          "text": "Solltet ihr nicht rechtzeitig behandelt werden und ausbluten, dürft ihr euch an die letzte RP Situation nicht erinnern."
+        },
+        {
+          "title": "§3.Abs. 4",
+          "text": "Personen, die behandelt wurden, dürfen nicht mehr an der laufenden Situation teilnehmen und sind kampfunfähig für 10 Minuten."
+        },
+        {
+          "title": "§3.Abs. 5",
+          "text": "Personen, die ausgeblutet sind, dürfen nicht mehr zur laufenden Situation zurückkehren und sind kampfunfähig für 10 Minuten."
+        },
+        {
+          "title": "§3.Abs. 6",
+          "text": "Das Absichtliche Abcampen von Krankenhäusern um Spawnende Personen abzufangen ist verboten."
+        }
+      ]
+    },
+    {
+      "title": "MODIFIKATIONEN §4",
+      "items": [
+        {
+          "title": "§4.Abs. 1",
+          "text": "Die Benutzung von Drittprogrammen, Mods und Executern ist strikt verboten."
+        },
+        {
+          "title": "§4.Abs. 2",
+          "text": "Nur optische Modpacks sind erlaubt. Modpacks die einen Vorteil verschaffen wie No Day, No Night, Nativ, Brasilien o. ähnliche optische Modpacks sind verboten. Dazu zählen auch alle Waffensounds und Waffenskins jeglicher Art (realistisch oder unrealistisch). Wenn man sich nicht sicher ist kommt man vorher in den Support und fragt nach"
+        }
+      ]
+    },
+    {
+      "title": "Support §5",
+      "items": [
+        {
+          "title": "§5 Abs. 1",
+          "text": "Es ist verboten, während einer laufenden RP-Situation in den Support zu kommen.\nDie aktive Situation muss erst ausgespielt werden."
+        },
+        {
+          "title": "§6 Abs. 2",
+          "text": "Regelverstöße wie Modding, Bugabusing müssen umgehend im Support gemeldet werden!"
+        },
+        {
+          "title": "§6 Abs. 3 Sollte man nach Aufforderung eines Teammitglieds sich nicht im Support einfinden wird dies als Support Flucht gewertet.",
+          "text": ""
+        },
+        {
+          "title": "§6 Abs. 4",
+          "text": "Ein bewusstes nachweisliches Täuschen des Supports (Lügen) ist verboten und wird empfindlich bestraft! Support Gespräche und deren Inhalte dürfen nicht an Dritte weitergegeben werden. Dazu gehört ebenfalls, dass solche Gespräche nicht gestreamt oder in einer anderen Form aufgenommen werden dürfen."
+        },
+        {
+          "title": "§6 Abs. 5",
+          "text": "Alle Anweisungen eines Teammitglieds müssen respektiert und akzeptiert werden."
+        },
+        {
+          "title": "§6 Abs. 6",
+          "text": "Jeder Supportfall muss innerhalb von 24 Stunden gemeldet werden."
+        },
+        {
+          "title": "§6 Abs. 7",
+          "text": "Jeder Supportfall kann nur mit Beweisen bearbeitet werden. Deshalb ist es auch immer wichtig, einen Clip vorweisen zu können.\nAnforderungen an ein Beweisvideo\nDer Situation Anfang muss vorhanden sein.\nAlle Parteien(auch der Aufnehmende) müssen klar zu verstehen sein.\nDatum und Uhrzeit müssen wenn möglich zu erkennen sein.\nEs dürfen nur Supportfälle zu Situationen eingereicht werden, die ihr selbst im RP miterlebt habt"
+        },
+        {
+          "title": "§6 Abs. 8",
+          "text": "Der Support über IC-Kommunikationsmittel (Handy, Funk, etc.) ist strengstens untersagt."
+        },
+        {
+          "title": "§6.Abs. 7",
+          "text": "Das Ausnutzen von Grauzonen und Bugs ist strikt verboten. Sollte euch eine Grauzone oder Bug auffallen, seid ihr verpflichtet, dies im Support zu melden und dies nicht auszunutzen."
+        }
+      ]
+    },
+    {
+      "title": "Blacklistwörter §7",
+      "items": [
+        {
+          "title": "Übersicht",
+          "text": "Toten Beleidigen\nHurensohn / Hurentochter\nSexistische Beleidigungen gegen Frauen sowie Männer\nAnspielungen auf das Regelwerk (Bibel, Hausordnung, etc.)\nGaming Begriffe (Aim, GG Good Game, Movement, etc.)\nAnspielungen auf Supporter IC (Engel, Götter, Glühwürmchen, Suppe, PowerRanger, etc.)\nLivestreams (Wörter wie Eule, Drohne etc. sind erlaubt)"
+        }
+      ]
+    },
+    {
+      "title": "Streaming §8",
+      "items": [
+        {
+          "title": "§8 Abs. 1",
+          "text": "Man kann jederzeit auf Empire State streamen. Ihr müsst dies nur im Titel durch z.B. [Empire State ] erkenntlich machen. Ausgenommen davon sind jegliche Support Gespräche, IC- sowie OOC."
+        },
+        {
+          "title": "§8 Abs. 2",
+          "text": "Jeder Streamer hat das Recht, auf unserem Server zu streamen. (Die Plattform ist hierbei egal.) Wir behalten uns jedoch vor, ein Streamingverbot auszusprechen, sollte der Streaming-Inhalt nicht unseren Vorstellungen entsprechen.\n§ 8 Abs. 3\nBSG (Backseat Gaming)\nWenn man Handlungsempfehlungen oder Anweisungen von einem Dritten in sein Roleplay einbezieht, meist von Streaming Zuschauern.\nDies ist strengstens verboten und wird dementsprechend sanktioniert.\nDie Streamer sind dazu angehalten, ihren Chat jederzeit sauber zu halten!"
+        },
+        {
+          "title": "§8 Abs. 4",
+          "text": "Sobald man selbst IC geht ( selber server wie der Streamer ) hat man aus diesen Stream rauszugehen ansonsten kann der Support es als META Gaming verwenden.!"
+        },
+        {
+          "title": "§8 Abs. 5",
+          "text": "Jegliche Information, die man in einem Stream erhält, darf man im RolePlay nicht verwenden und fällt unter Meta-Gaming."
+        }
+      ]
+    },
+    {
+      "title": "Soundboard Regelung §9",
+      "items": [
+        {
+          "title": "§9 Abs.1",
+          "text": "Musik hören ist erlaubt, sofern man keine anderen Personen mit der Sprachrange stört!"
+        },
+        {
+          "title": "§9 Abs.2",
+          "text": "Der Ton muss angepasst sein, Übersteuerung ist verboten ."
+        },
+        {
+          "title": "§9 Abs.3",
+          "text": "Die abgespielte Musik/Töne dürfen nicht gegen das Regelwerk verstoßen!"
+        },
+        {
+          "title": "§9 Abs.4",
+          "text": "Solltet ihr aufgefordert werden, die Musik auszustellen oder leiser zu machen, so macht ihr das auch! (auch von anderen Spielern)"
+        }
+      ]
+    },
+    {
+      "title": "Millionenstadt Prinzip §10",
+      "items": [
+        {
+          "title": "Übersicht",
+          "text": "Wir spielen nach einem Millionenstadt Prinzip! Dies bedeutet, dass in jedem Haus/Wohnung jemand wohnt und es auf allen öffentlichen Plätzen und Hauptverkehrsstraßen Überwachungskameras gibt. Deine Taten werden also fast überall und ständig beobachtet. Bedenke, wo du deine nächste kriminelle Handlung ausübst. Das Hören von Fahrzeuggeräuschen, Tönen, Schreien oder Sonstigem ist also normal und kein deutlicher Grund, die Flucht zu ergreifen. Des Weiteren kannst du dir niemals sicher sein, ob die Person, die vor dir steht, die gleiche ist, die du gestern getroffen hast. Das Erkennen von Personen, die maskiert sind, ist nicht gestattet. Außerdem darf man maskierte Bürger nicht an der Stimme erkennen. Es ist gestattet, Personen einer Gruppierung (Fraktion) zuzuordnen, aber diese nicht namentlich als Einzelperson zu erkennen.\n“Willkommen in der Millionen-Metropole Los Santos im Staate San Andreas. Hier unter Millionen von Menschen, bist du niemals wirklich alleine! Ein Mafioso wird sich hier niemals in einer Menschenmenge oder in der Stadt erkenntlich machen. Schießereien sollten, wenn möglich, nicht auf öffentlichen Straßen stattfinden, dort könntet ihr gesehen werden. Kameras können jederzeit euch oder eure Nummernschilder erkennen. Jemanden ausrauben oder als Geisel nehmen, sollte man hier lieber in dunklen Seitengassen durchführen als auf öffentlichen Straßen. Wenn es mal nicht anders geht, dann sollte man zumindest gut vorbereitet sein und das ganze im Eiltempo durchziehen.”\nStand: 27.06.2026"
+        }
+      ]
+    }
+  ]
+}

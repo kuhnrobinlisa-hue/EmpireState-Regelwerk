@@ -1,0 +1,405 @@
+{
+  "title": "Fraktionsregelwerk",
+  "updated": "2026",
+  "sections": [
+    {
+      "title": "Hinweise",
+      "items": [
+        {
+          "title": "Allgemein",
+          "text": "Unser Regelwerk befindet sich in\nständiger\nBearbeitung. Jeder Spieler auf\nunserem\nServer ist verpflichtet, sich stets auf dem neuesten Stand zu halten.\nWICHTIG: Sämtliche Konzepte werden per Ticket an die Fraktionsverwaltung geschickt!\nDanach jedoch wird alles andere nur noch Ingame geregelt, mehr Informationen bekommt Ihr dazu im Ticket.\nseit gespannt :)"
+        }
+      ]
+    },
+    {
+      "title": "Bad Fraktionen §1",
+      "items": [
+        {
+          "title": "§1 Abs. 1:",
+          "text": "Eine Fraktion muss folgendermaßen bestehen:\nIllegale Fraktionen -> mind. 5 Personen\nLegale Fraktion / Unternehmen -> 2 Personen\nMC -> mind. 5 Personen\nGruppierungen -> max. 5 Personen"
+        },
+        {
+          "title": "§1 Abs. 2:",
+          "text": "Offizielle Fraktionen dürfen maximal aus 15 Personen bestehen.\nInoffizielle Fraktionen dürfen maximal zu 10 agieren."
+        },
+        {
+          "title": "§1 Abs. 3:",
+          "text": "Neu anerkannte Bad-Fraktionen haben eine einwöchige Probezeit und Aufbauschutz, in der aktiv gespielt werden sollte."
+        },
+        {
+          "title": "§1 Abs. 4:",
+          "text": "Fraktion Outfit:\nEine Fraktion muss entsprechend ihrem Ruf gekleidet sein.\nGang muss aussehen wie eine Gang\n- Mafia muss aussehen wie eine Mafia\nEs ist Pflicht, mindestens 2 Familien Kleidungsstücke zu tragen z.b T-Shirt + Hose oder Flag + T-shirt Anhand dieser darf man entsprechend der Fraktion zugeordnet werden."
+        },
+        {
+          "title": "§1 Abs. 5:",
+          "text": "Das Auftreten einer Fraktion muss ihrem Ruf entsprechen. Eine Gang fährt z.B keine Luxusfahrzeuge. Auch das Dominieren von z.B dem Waffengeschäft ist einer Mafia oder einem Kartell gewidmet."
+        },
+        {
+          "title": "§1 Abs. 6:",
+          "text": "Eine neu gegründete illegale Fraktion hat eine Woche \"Aufbauschutz\", um sich aufbauen zu können. Sollte diese neu gegründete Fraktion innerhalb der Woche gegen andere illegale Fraktionen vorgehen, verfällt der \"Aufbauschutz\". Sollte der \"Aufbauschutz\" nicht von anderen illegalen Fraktionen eingehalten werden, ist mit einer harten Sanktion zu rechnen."
+        },
+        {
+          "title": "§1 Abs. 7:",
+          "text": "Sobald eine Illigale Fraktion offiziell geworden ist, bekommt diese pro offizielles Mitglied:\n5 Weste pro Person, 1 MK2 Pistole pro Person, sowie 5 Munition pro Person, um den Start ein wenig zu erleichtern."
+        },
+        {
+          "title": "§1 Abs. 8:",
+          "text": "Jede Bad Fraktion darf jeweils nur eine illegale Route besitzen."
+        },
+        {
+          "title": "§1 Abs. 9:",
+          "text": "Ein Baseraid darf alle 6 std ausgeführt werden, die Gegenpartei jedoch darf sofort reagieren und muss nicht 6 Std warten."
+        },
+        {
+          "title": "§1 Abs. 10:",
+          "text": "Für ein Baseraid müssen schwerwiegende Gründe vorliegen z.B\nNicht Bezahlen einer Forderung,\nDie Einnahme der Route,\nDas mehrmalige Zinken.\nGründe wie: Er hat mein Auto geklaut oder er war frech, sind keine gründe für einen Baseraid."
+        },
+        {
+          "title": "§1 Abs. 11:",
+          "text": "Bei geplante Aktionen wie z.B Räube etc. ist genehmigt Geiseln zu nehmen, pro Geisel darf eine\nForderung gestellt werden. Fake Geiseln sind VERBOTEN."
+        },
+        {
+          "title": "§1 Abs. 12:",
+          "text": "Pro Geisel darf ein Lösegeld max. 15.000$ pro Zivi-Geisel und 30.000$ pro Staatsmitarbeiter\n( Medical Department & Police Department )\ngefordert werden."
+        },
+        {
+          "title": "§1 Abs. 13:",
+          "text": "Es ist nicht erlaubt, Bürger zu zwingen, ihre Kofferräume zu öffnen, um Gegenstände zu stehlen oder an einem Bankautomaten geld abzuheben."
+        },
+        {
+          "title": "§1 Abs. 14:",
+          "text": "Das Lösegeld/ Equipment sollte einem realistischen Wert entsprechen. Hierbei darf pro Zivil Geisel ein Lösegeld in Höhe von 15.000$ verlangt werden. Staatliche Langwaffen (Sturmgewehr) dürfen nicht für eine Geisel gefordert werden. Bei kleineren Automatikwaffen kann verhandelt werden. Wer hierbei sein Gegenüber mit Power oder FailRP zu etwas zwingt, muss mit administrativer Kündigung/ Bestrafung rechnen."
+        },
+        {
+          "title": "§1 Abs. 15:",
+          "text": "Nach einem Raub müssen alle Beteiligten eine Stunde warten, bis sie den nächsten Raub starten dürfen. Zu den Beteiligten zählt die gesamte Fraktion."
+        },
+        {
+          "title": "§1 Abs. 16:",
+          "text": "Das gezielte Cop-Farming für Räube ist untersagt!"
+        },
+        {
+          "title": "§1 Abs. 17:",
+          "text": "Bei jeder Geiselnahme für einen Raub sollte stets das RP im Vordergrund stehen, hierbei zählt\nnicht das reine finanzielle Interesse."
+        },
+        {
+          "title": "§1 Abs. 18:",
+          "text": "Bad Fraktionen ist es gestattet Cops Westen so wie Normale Pistolen zu\nentwenden allerdings nur wenn es auch zu einer gemeinsame Aktion kam z.B Gangs schießen\ngegen die Cops. Es darf nichts aus den Kofferräumen der Cops entwendet werden.\nWICHTIG: Es darf kein Staatliches Equipment entwendet werden, desweiteren dürfen die gegenstände erst entwendet werden nachdem der Medic die Bewusstlose Person hoch geholt\nhat."
+        },
+        {
+          "title": "§1 Abs. 19:",
+          "text": "Der bekannte One Punch / One Hit ist strengstens Verboten!"
+        },
+        {
+          "title": "§1 Abs. 20:",
+          "text": "Kommt es vor einer Wende zu einer Festnahme ( Handschellen wurden angebracht ) ist dieses auch\nnach der Wende so fortzuführen, auch wenn man augenscheinlich keine Handschellen mehr trägt sollte dies nicht getan werden gilt dieses als FailRp und wird Sanktioniert."
+        },
+        {
+          "title": "§1 Abs. 21:",
+          "text": "Wer von einer Bad Fraktion in eine Staatliche Fraktion wechseln möchte, muss vorher mindestens 5 Tage lang Zivilist sein und mindestens 7 Tage straffrei."
+        },
+        {
+          "title": "§1 Abs. 22:",
+          "text": "Ein Fraktionskrieg muss bei der Empire State Ingame angemeldet werden und kann nur genehmigt werden, wenn es für diesen Kriegsvertrag triftige Gründe gibt.\nSofern es genehmigt wird, dauert dieser Krieg 3 Tage und ist erst gewonnen, wenn eine der\nParteien 2 von 3 Kämpfen gewonnen hat oder eine Partei freiwillig aufgibt, alternativ gibt es die möglichkeit auf einen sofortigen Best off Three wenn beide Parteien damit einverstanden sind & alles dinge besprochen wurden sind mit der Empire State."
+        }
+      ]
+    },
+    {
+      "title": "Staatsfraktionen §2",
+      "items": [
+        {
+          "title": "§2 Abs. 1:",
+          "text": "Korruption ist generell verboten, solange es nicht mit der Fraktionsverwaltung abgesprochen ist.\nDie herausgabe von Staatlichen eigentum ( LSPD & LSMD ) wie Westen, Waffen etc. ist\nStrengstens verboten."
+        },
+        {
+          "title": "§2 Abs. 2:",
+          "text": "Cop, Medic, Mafia, Gang-Baiting ist verboten. Als diese Zählt sinnlose Provokation von\nFraktionen."
+        },
+        {
+          "title": "§2 Abs. 3:",
+          "text": "Medics und Mechaniker sind unantastbar, sobald sie im Dienst sind. Ausnahmen hierbei sind\nstarke Provokationen oder Hochholen ohne Aufforderung der Gewinnerpartei."
+        },
+        {
+          "title": "§2 Abs. 4:",
+          "text": "Es gilt Medic-RP zu führen, darunter versteht man, Schmerzen realistisch auszuspielen sowie\nVerletzungen auszuspielen sind."
+        },
+        {
+          "title": "§2 Abs. 5:",
+          "text": "Mitglieder einer Staatsfraktion sind dazu gezwungen, im Dienst mit einem Dienstauto zu\nfahren.\nAußerhalb des Dienstes dürfen Staatsfraktionen keine Dienstautos fahren, Ausnahme davon gilt\nfür die Führungsebene des Police Departments."
+        },
+        {
+          "title": "§2 Abs. 6:",
+          "text": "Das Einmischen von Staatsfraktionen in Schießereien sowie das Stürmen von Situationen, bei\ndenen mehr als eine Fraktion beteiligt ist, ist strengstens verboten.\nSollten Zivilisten verletzt werden oder die Schießerei befindet sich an einem öffentlichen Platz\ndürfen Staatsfraktionen eingreifen. Ein Gelände der Bad-Fraktion darf nur mit einem\nDurchsuchungsbeschluss betreten werden sollte ein DOJ vorhanden sein.\nSollte kein DOJ vorhanden sein, darf das LSPD selbst entscheiden und dieses gilt dann als\nRazzia."
+        },
+        {
+          "title": "§2 Abs. 7:",
+          "text": "Dem MD ist es nicht gestattet, Waffen mit sich zu führen und sie zu benutzen, ausgenommen\neinen Taser mit der Berechtigung der Leitungsebene sowie einer bescheinigung vom DOJ."
+        },
+        {
+          "title": "§2 Abs. 8:",
+          "text": "Bestimmte Gruppierungen der Staatsfraktionen dürfen auf Bereitschaft gehen\nLSPD:\n-Leitungsebene\n-SWAT\nLSMD:\n-Leitungsebene\n-Notfallärzte"
+        },
+        {
+          "title": "§2 Abs. 9:",
+          "text": "Es ist NICHT gestattet, dem LSPD staatliches equipment abzunehmen!\nAbgenommen werden dürfen dinge wie:\nNormale Westen & normale Pistolen, sowie MK2 Pistolen.\nLangwaffen dürfen NICHT abgenommen werden."
+        },
+        {
+          "title": "§2 Abs. 10:",
+          "text": "Die Polizeiausrüstung muss bei Kündigung sofort wieder zurückgegeben werden, passiert dieses\nnicht, kann dies vom Support hart bestraft werden."
+        },
+        {
+          "title": "§2 Abs. 11:",
+          "text": "Das LSPD darf ohne Richter eine maximale\nHaftzeit\nvon 60 Einheiten vergeben.\nEin Richter darf eine Haftzeit auf 90 Einheiten erhöhen."
+        },
+        {
+          "title": "§2 Abs. 12:",
+          "text": "Medics dürfen erst wiederbeleben, sobald die Schießerei beendet ist und keine Gefahr mehr\nbesteht.Sobald es zu einer Schießerei kommt ist ein Medic verpflichtet sich aus der Gefahrenzone\nzu entfernen."
+        },
+        {
+          "title": "§2 Abs. 13:",
+          "text": "Illegale Routen dürfen vom LSPD maximal 1 mal PRO Sonnenwende / Serverrestart gestürmt\nwerden."
+        },
+        {
+          "title": "§2 Abs. 14:",
+          "text": "Sobald es ein DOJ gibt oder Richter, müssen Razzien beantragt werden vom LSPD, diese gilt NICHT für illegale Routen."
+        },
+        {
+          "title": "§2 Abs.15:",
+          "text": "Bei einem Bankraub, Geiselnahme oder einem Ladenraub etc. muss von dem LSPD keine bedrohliche Tat Ankündigung gegeben werden. Bei dem Widersetzen von Verhandlungen ist mit einer Stürmung zu rechnen."
+        },
+        {
+          "title": "§2 Abs.16:",
+          "text": "Staatskonten und Asservatenkammer sind in keinem Fall zu veruntreuen.\nNICHT unter Korruption fällt hingegen der Handel mit Informationen ( um z.B herauszufinden, wer die Geldwäsche oder den Waffenhandel betreibt):\nUnwissenheit Schützt vor Strafe Nicht!"
+        }
+      ]
+    },
+    {
+      "title": "Neutrale Fraktionen / Unternehmen §3",
+      "items": [
+        {
+          "title": "§3 Abs. 1:",
+          "text": "Neutralen Fraktionen ist es nicht gestattet einen Base-Raid zu machen."
+        },
+        {
+          "title": "§3 Abs. 2:",
+          "text": "Der Chef einer neutralen Fraktion darf ein Hausverbot erteilen, woran sich die Bürger halten\nmüssen. Wird dieses nicht eingehalten, ist es dieser Fraktion gestattet, sich zu wehren oder das\nLSPD dazu zu ziehen."
+        },
+        {
+          "title": "§3 Abs. 3:",
+          "text": "Neutrale Fraktionen dürfen Geschäfte mit staatlichen sowie Crime Fraktionen machen, solange\ndies mit der Fraktionsverwaltung abgesprochen wurde und genehmigt wurde was die Crime\nFraktionen betrifft."
+        },
+        {
+          "title": "§3 Abs. 4:",
+          "text": "Neutralen Fraktionen ist es nicht gestattet, zusammen mit Staats / Bad Fraktionen zu agieren\n(SCHIEßEN!!!!) jedoch ist es den neutralen Fraktionen gestattet jemanden für Ihren schutz zu\nbeauftragen ."
+        },
+        {
+          "title": "§3 Abs. 5:",
+          "text": "Mitglieder einer Bad Fraktion ist es nicht gestattet, eine Anwaltslizenz zu erhalten.\nBei Beitritt einer Bad Fraktion muss diese abgelegt werden."
+        }
+      ]
+    },
+    {
+      "title": "Maskierung §4",
+      "items": [
+        {
+          "title": "§4 Abs.1",
+          "text": "Spieler mit einer Vollmaskierung dürfen nicht anhand der Stimme/ Akzent erkannt werden."
+        },
+        {
+          "title": "§4 Abs.2",
+          "text": "Als Vollmaskierung gilt z.B Bandana, Cap + Sonnenbrille\nEs müsse alle gesichts und kopf parteien bedeckt werden."
+        },
+        {
+          "title": "§4 Abs. 3",
+          "text": "Die Identifizierung eines Spielers kann nur durch den Sichtkontakt erfolgen wen man den Spieler vorher ohne Maske gesehen hat etc.."
+        },
+        {
+          "title": "§4 Abs.4",
+          "text": "Ein Spieler in einem anderen Raum gilt solange als nicht identifiziert, bis er gesehen wird."
+        },
+        {
+          "title": "§4 Abs.5",
+          "text": "Personen in einer Gruppierung mit Vollmaskierung sind nicht erkennbar, JEDOCH ist Kleidung identifizierbar. Hier wird mit gesundem Menschenverstand agiert - Bsp. Du hast bereits mit ein und demselben Cop 15 RP Situationen gehabt und er hat dich auch schon ohne Maske gesehen, kann er dich erkennen."
+        },
+        {
+          "title": "§4 Abs.6",
+          "text": "Für Anrufe gilt:\nDer Anrufer von einer unbekannten Rufnummer gilt als unbekannt. (Erlaubt sind in diesem Fall auch Stimmverzerrer bei ordentlichem RP-Hintergrund)."
+        }
+      ]
+    },
+    {
+      "title": "Blood-In/ Blood-Out §5",
+      "items": [
+        {
+          "title": "§5 Abs. 1",
+          "text": "Ein Spieler, der einen Blood-In hatte, kann einen Blood-Out erhalten."
+        },
+        {
+          "title": "§5 Abs. 2",
+          "text": "Bei einem Blood-In geht der Besitz des Spielers nicht automatisch in den Besitz der Gang über."
+        },
+        {
+          "title": "§5 Abs. 3",
+          "text": "Ein Spieler kann mit einem Blood-In nicht gezwungen werden, Besitz (Firmen/Autos etc.) an die Gang oder andere Gangmitglieder zu überschreiben."
+        },
+        {
+          "title": "§5 Abs. 4",
+          "text": "Auch ein OG muss mit einem Blood-Out rechnen, sobald 75% der Fraktion damit einverstanden ist (muss mit der Empir State abgeklärt und bewiesen werden können)."
+        },
+        {
+          "title": "§5 Abs. 5",
+          "text": "Der Spieler, der den Blood-Out erhält, muss vorab in Kenntnis gesetzt werden.\nEbenso muss die Fraktion dieses aufnehmen, für den Fall das es zu einem Support gespräch kommt."
+        },
+        {
+          "title": "§5 Abs. 6",
+          "text": "Ein Blood-Out darf nur von einer Offiziellen Fraktion durchgeführt werden und muss einen logischen RP-Grund haben."
+        },
+        {
+          "title": "§5 Abs. 7",
+          "text": "Beim Blood-Out muss die betroffene Person die Informationen und die Zeit bei der Fraktion vergessen, heißt sämtliche Deals,Geschäfte, Kontakte etc."
+        },
+        {
+          "title": "§5 Abs. 8",
+          "text": "Es muss sichergestellt werden, dass im Anschluss alle Mitglieder über den Blood-Out informiert werden. Sollte der gebloodoutete Spieler weiterhin Informationen von der Zeit innerhalb der Fraktion benutzen, so ist dies mit einer Aufnahme / Clip im Support zu melden."
+        }
+      ]
+    },
+    {
+      "title": "Hinrichtungen §6",
+      "items": [
+        {
+          "title": "§6 Abs. 1",
+          "text": "Hinrichtungen können nur in einem Antrag genehmigt werden und müssen einen tiefgründigen RP-Hintergrund haben, der keine andere Lösung bietet."
+        },
+        {
+          "title": "§6 Abs. 2",
+          "text": "Hinrichtungen müssen von dem Antragsteller (Mörder) durchgeführt werden.\nBei Extremfällen übernimmt dies jedoch die Empire State."
+        },
+        {
+          "title": "§6 Abs. 3",
+          "text": "Nach einer Hinrichtung muss sich der hingerichtete Spieler im Support einfinden, um das weitere Vorgehen abzustimmen."
+        },
+        {
+          "title": "§6 Abs. 4",
+          "text": "Es ist ab dem Bekanntwerden des Hinrichtungsantrag, verboten materielle Vermögensgegenstände (z.B. Firmen/Autos) zu verschenken bzw. an andere Spieler zu übertragen/ verkaufen."
+        },
+        {
+          "title": "§6 Abs. 5",
+          "text": "Der Spieler hat die Möglichkeit, spätestens 24 Stunden nach der Hinrichtung ein Testament vorzulegen. Dieses wird dann im Support von einem Administrator oder höher besprochen."
+        },
+        {
+          "title": "§6 Abs. 6",
+          "text": "Dem neuen Charakter des Spielers ist es untersagt, in die alten RP-Stränge seines vorherigen Charakters einzusteigen."
+        },
+        {
+          "title": "§6 Abs. 7",
+          "text": "Der Hingerichtete darf mit dem neuen Charakter keine Rache für die Hinrichtung ausüben."
+        }
+      ]
+    },
+    {
+      "title": "Forderungen bei Geiselnahmen §7",
+      "items": [
+        {
+          "title": "§7 Abs.1",
+          "text": "Pro Zivilist max.15.000$. (Crime Fraktionsmitglieder zählen auch als Zivilisten)"
+        },
+        {
+          "title": "§7 Abs. 2",
+          "text": "Pro Staatsmitarbeiter max. 30.000$. ( LSMD & LSPD )"
+        },
+        {
+          "title": "§7 Abs.3",
+          "text": "Geiselnahme der eigenen Fraktion ist verboten. → Zählt zu FailRP"
+        },
+        {
+          "title": "§7 Abs. 4",
+          "text": "Ihr dürft max. 4 Geiseln bei einem Ladenraub haben!"
+        },
+        {
+          "title": "§7 Abs. 5",
+          "text": "Ihr dürft max. 8 Geiseln bei einem Juwelenraub haben!"
+        },
+        {
+          "title": "§7 Abs. 6",
+          "text": "Ihr dürft max. 10 Geiseln bei einem Staatsbankraub haben!"
+        },
+        {
+          "title": "§7 Abs. 7",
+          "text": "Die Forderung von Ausrüstungsgegenständen von PD´lern ist verboten, ebenso das sie diese Ablegen sollen."
+        },
+        {
+          "title": "§7 Abs. 8",
+          "text": "Pro Geisel darf maximal eine Forderung gestellt werden."
+        },
+        {
+          "title": "§7 Abs. 9",
+          "text": "Es dürfen nur Legale direkt beschaffbare Items gefordert werden. Illegale Items/Gegenstände\ndürfen NICHT gefordert werden."
+        },
+        {
+          "title": "§7 Abs. 10",
+          "text": "Das RP sollte bei den Verhandlungen im Vordergrund stehen."
+        }
+      ]
+    },
+    {
+      "title": "Sperrzonen §8",
+      "items": [
+        {
+          "title": "§8 Abs.1",
+          "text": "Sperrzonen sind Gefahrenzonen. Das unnötige Aufhalten in einer Sperrzone ist verboten."
+        },
+        {
+          "title": "§8 Abs.2",
+          "text": "Für staatliche Fraktionen heißt es aber nicht, dass wild um sich geschossen werden darf. Es wird weiterhin ein triftiger Schussgrund benötigt!"
+        },
+        {
+          "title": "§8 Abs.3",
+          "text": "Sperrzonen sollten mit Bedacht ausgerufen werden und nicht bei jeder kleinen Straftat!"
+        },
+        {
+          "title": "§8 Abs.4",
+          "text": "Das mehrfache Begeben in eine Sperrzone mündet in eine Schusserlaubnis seitens der Staatsfraktion(-en)!"
+        }
+      ]
+    },
+    {
+      "title": "Drittpartei §9",
+      "items": [
+        {
+          "title": "§9 Abs.1",
+          "text": "Als Drittpartei gilt, wenn 2x Parteien gegen 1x Partei agiert!\n(PD/FIB/Army sind davon ausgeschlossen)"
+        },
+        {
+          "title": "§9 Abs.2",
+          "text": "Zivilisten ist es gestattet, mit maximal 5 Personen zu agieren."
+        },
+        {
+          "title": "§9 Abs.3",
+          "text": "Seid ihr einheitlich zivil gekleidet (2 Erkennungsmerkmale) und in keiner Fraktion dürft ihr Raubüberfälle (natürlich Regelwerk konform) starten. Dies wäre dann keine Drittpartei."
+        },
+        {
+          "title": "§9 Abs.4",
+          "text": "Clubs/Event-Locations: Besitzt einer Bad Fraktion oder aber auch eine Zivi-Gruppe einen\nClub (bsp. Unicorn) oder eine Event-Location so ist es gestattet das bei einer Bad-Fraktion Personen den Job des Clubs oder aber der Event-Location haben dürfen, zusätzlich weiterhin zugehörig ihrer eigentlichen Bad-Fraktion sind (Erkenntlich als die jeweilige Bad-Fraktion). Somit dürfen User, die bei einer Bad-Fraktion sind und parallel in einem Club oder einer Event-Location arbeiten, zusammen agieren. Ausgenommen sind hiervon Zivilisten, die dort angestellt sind. Diese dürfen nur im Bereich des Clubs/Eventlocations zusammen mit der jeweiligen Bad-Fraktion agieren."
+        },
+        {
+          "title": "§9 Abs.5",
+          "text": "Das Begeben in ein Gefecht, um angeschossen zu werden und daraufhin mit zu agieren ist verboten und wird ebenfalls als 3. Partei gewertet!"
+        },
+        {
+          "title": "§9 Abs.6",
+          "text": "Mögliche Ausnahmen:\nFraktion A hält die Person von Fraktion C auf ihrem Gelände fest. Fraktion B wird daraufhin von Fraktion A dazugeholt und ebenfalls festgehalten. Fraktion B und C dürfen nun zusammen gegen den Aggressor der Situation (Fraktion A) agieren.\nZivilist und Person von Fraktion B werden an Ort x von Fraktion A festgehalten.\nFraktion B kommt dazu, der Zivilist schießt aus Eigeninitiative zusammen mit Fraktion B gegen den Aggressor der Situation (Fraktion A)\nU.Ä. Situationen, falls ihr euch nicht Sicherheit, zögert nicht, im Support nachzufragen!"
+        }
+      ]
+    },
+    {
+      "title": "Millionenstadt Prinzip §10",
+      "items": [
+        {
+          "title": "Übersicht",
+          "text": "Wir spielen nach einem Millionenstadt Prinzip! Dies bedeutet, dass in jedem Haus/Wohnung jemand wohnt und es auf allen öffentlichen Plätzen und Hauptverkehrsstraßen Überwachungskameras gibt. Deine Taten werden also fast überall und ständig beobachtet. Bedenke, wo du deine nächste kriminelle Handlung ausübst. Das Hören von Fahrzeuggeräuschen, Tönen, Schreien oder Sonstigem ist also normal und kein deutlicher Grund, die Flucht zu ergreifen. Des Weiteren kannst du dir niemals sicher sein, ob die Person, die vor dir steht, die gleiche ist, die du gestern getroffen hast. Das Erkennen von Personen, die maskiert sind, ist nicht gestattet. Außerdem darf man maskierte Bürger nicht an der Stimme erkennen. Es ist gestattet, Personen einer Gruppierung (Fraktion) zuzuordnen, aber diese nicht namentlich als Einzelperson zu erkennen.\n“Willkommen in der Millionen-Metropole Los Santos im Staate San Andreas. Hier unter Millionen von Menschen, bist du niemals wirklich alleine! Ein Mafioso wird sich hier niemals in einer Menschenmenge oder in der Stadt erkenntlich machen. Schießereien sollten, wenn möglich, nicht auf öffentlichen Straßen stattfinden, dort könntet ihr gesehen werden. Kameras können jederzeit euch oder eure Nummernschilder erkennen. Jemanden ausrauben oder als Geisel nehmen, sollte man hier lieber in dunklen Seitengassen durchführen als auf öffentlichen Straßen. Wenn es mal nicht anders geht, dann sollte man zumindest gut vorbereitet sein und das ganze im Eiltempo durchziehen.”"
+        }
+      ]
+    }
+  ]
+}
